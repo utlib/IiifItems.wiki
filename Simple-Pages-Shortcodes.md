@@ -2,6 +2,10 @@ _Note: If you are unfamiliar with the Exhibit Builder plugin for Omeka, please r
 
 IIIF Toolkit also adds two shortcodes to the Simple Pages plugin, ```mirador_items``` and ```mirador_collections```. This allows you to embed Mirador viewers into custom pages, preloaded with manifests for items or collections.
 
+[[/images/shortcode_form.png]]
+
+[[/images/shortcode_mirador.png]]
+
 To use these shortcodes, simply prepend ```mirador_``` in front of the standard ```items``` and ```collections``` shortcodes ([details here](http://omeka.org/codex/Shortcodes)). Here are some examples:
 
 *Example 1: Embed a collection's manifest by ID*
