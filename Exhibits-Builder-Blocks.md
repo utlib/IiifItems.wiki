@@ -6,8 +6,16 @@ IIIF Toolkit with Mirador embeds the Mirador Viewer in Exhibits via two new bloc
 
 This creates a Mirador Viewer that allows you to scroll between multiple Omeka Items to view. The interface is identical to the Gallery block.
 
+[[/images/exhibits_items_block.png]]
+
+[[/images/exhibits_items_demo.png]]
+
 ## Remote IIIF Manifest Embedding Block
 
 This creates a Mirador Viewer that allows you to embed arbitrary IIIF Manifests from anywhere on the Internet. Simply enter the manifest URLs in order and click "Add Another" if you want to select from multiple manifests. The first manifest added will be automatically shown by default.
 
 Note: If your Omeka site is secured (served over HTTPS), you can only reference secured manifests (HTTPS) due to browser security permissions.
+
+[[/images/exhibits_manifests_block.png]]
+
+[[/images/exhibits_manifests_demo.png]]
