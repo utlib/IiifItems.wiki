@@ -3,7 +3,9 @@ If you have IIIF content that you want to edit, annotate and/or present, you can
 **Reminder:** Please respect usage rights before importing any content.
 
 ## Options
-The IIIF Toolkit page lets you choose how you will import the IIIF content into Omeka:
+The IIIF Toolkit import form lets you choose how you will import the IIIF content into Omeka:
+
+[[/images/import_form.png]]
 
 | Option | Description |
 | --- | --- |
@@ -20,12 +22,18 @@ The IIIF Toolkit page lets you choose how you will import the IIIF content into 
 
 This is the most common use case for the importer. With just a manifest URL, you can download entire manuscripts or image sets into Omeka.
 
+[[/images/import_manifest.png]]
+
 # Importing Canvas Fragments
 
 By selecting "Canvas" as the type, you can import individual images (ex. one page from a manuscript) from a IIIF manifest.
 
 The most convenient way to use this option is to copy and paste parts from a IIIF manifest. This is useful for reconstructing a manifest from several disparate sources.
 
+[[/images/import_canvas.png]]
+
 # Status Panel
 
 Regardless of the “Type” of IIIF content you choose to import, you will see a status page of the import in real-time. This will indicate when an import is complete or if an error occurred during the process.
+
+[[/images/import_status.png]]
