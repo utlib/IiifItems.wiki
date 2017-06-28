@@ -8,7 +8,6 @@ Welcome to the IIIF Toolkit Wiki!
 # For End Users
 * [[Importing IIIF Content]]
 * [[IIIF Types ↔ Omeka Types]]
-* [[Metadata Editing]]
 * [[Mirador Viewer]]
 * [[Using the Annotator]]
 
