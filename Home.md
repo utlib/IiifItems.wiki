@@ -15,9 +15,9 @@ Welcome to the IIIF Toolkit Wiki!
 * [[System Requirements and Dependencies]]
 * [[Configurations]]
     * [[Reference IIIF Image Server Configuration for Loris]]
-* [[Metadata Elements]]
-* [[Permissions]]
+* [[Access Permissions]]
 
 # For Developers
 * [[The Mirador-Omeka Annotator Endpoint]]
+* [[New Metadata Elements]]
 * [Issue Tracker](https://github.com/utlib/IiifItems/issues)
