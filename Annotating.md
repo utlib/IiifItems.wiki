@@ -1,11 +1,13 @@
 Collections and Items (which are not annotations themselves) can be annotated in either of the following ways:
 
 Method 1: The "Annotate" link on the admin listing entry of an Omeka Collection or Omeka Item.
+[[/images/annotator_link_listings.png]]
 
 Method 2: The "Annotate" button on the admin page of a Omeka Collection or Omeka Item.
+[[/images/annotator_link_show.png]]
 
-When the annotator appears, the annotation tools should appear by default (can be toggled on and off with the  icon). To make a new annotation:
-
+When the annotator appears, the annotation tools should appear by default (can be toggled on and off with the [[/images/annotator_annotate_icon.png]] icon). To make a new annotation:
+[[/images/annotator_annotator.png]]
 * Select one of the five annotation tool types (rectangle, ellipse, freehand, polygon, pin) and draw the region on the canvas.
 * Enter the annotation text in the box that appears. You can also apply tags to the annotation to facilitate searching and organization, each separated by a space.
 * Select "Save" to submit your annotation. This will create an annotation-type Omeka Item.
