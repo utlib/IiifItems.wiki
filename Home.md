@@ -9,7 +9,7 @@ Welcome to the IIIF Toolkit Wiki!
 * [[Importing IIIF Content]]
 * [[IIIF Types ↔ Omeka Types]]
 * [[Mirador Viewer]]
-* [[Using the Annotator]]
+* [[Annotating]]
 
 # For Administrators
 * [[System Requirements and Dependencies]]
