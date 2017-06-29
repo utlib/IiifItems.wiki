@@ -1,6 +1,6 @@
 ## Loris Local (same system as the Omeka installation)
 
-1. Grant read access to the ```files/original``` for the user account running Apache.
+1. Grant read access to the ```files/original``` for the user account running Loris.
 2. Open the Loris configuration file (default: ```/etc/loris2/loris2.conf```)
     * Under the section loris.Loris, set redirect_canonical_image_request and redirect_id_slash_to_info to True.
     * Under the section resolver, enable the local file system resolver by setting impl to ```'loris.resolver.SimpleFSResolver'``` and ```src_img_root``` to the absolute path of the Omeka ```files/original``` directory.
