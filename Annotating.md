@@ -1,4 +1,4 @@
-Collections and Items (which are not annotations themselves) can be annotated in either of the following ways:
+Manifest-type Collections and Items (which are not annotations themselves) can be annotated in either of the following ways:
 
 Method 1: The "Annotate" link on the admin listing entry of an Omeka Collection or Omeka Item.
 [[/images/annotator_link_listings.png]]
