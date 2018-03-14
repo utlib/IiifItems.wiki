@@ -4,6 +4,7 @@ Mapping follows the conventions below:
 
 | IIIF | Omeka |
 | --- | --- |
+| Collection | Collection (with "IIIF Type" metadata set to "Collection")
 | Manifest | Collection (with "IIIF Type" metadata set to "Manifest" or left at default) |
 | Canvas | Item (with "IIIF Type" metadata left at default) |
 | Annotation | Item (with item type set to "Annotation") |
