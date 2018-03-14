@@ -12,7 +12,7 @@ This creates a Mirador Viewer that allows you to scroll between multiple Omeka I
 
 ## Remote IIIF Manifest Embedding Block
 
-This creates a Mirador Viewer that allows you to embed arbitrary IIIF Manifests from anywhere on the Internet. Simply enter the manifest URLs in order and click "Add Another" if you want to select from multiple manifests. The first manifest added will be automatically shown by default.
+This creates a Mirador Viewer that allows you to embed arbitrary IIIF Manifests or Collections from anywhere on the Internet, including your Omeka instance. Simply enter the manifest or collection URLs in order and click "Add Another" if you want to select from multiple manifests. The first manifest added will be automatically shown by default.
 
 Note: If your Omeka site is secured (served over HTTPS), you can only reference secured manifests (HTTPS) due to browser security permissions.
 
