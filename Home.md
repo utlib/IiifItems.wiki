@@ -12,6 +12,7 @@ Welcome to the IIIF Toolkit Wiki!
 * [[Annotating]]
 * [[Exhibits Builder Blocks]]
 * [[Simple Pages Shortcodes]]
+* [[Neatline Integration]]
 
 # For Administrators
 * [[System Requirements and Dependencies]]
