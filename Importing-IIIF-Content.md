@@ -36,6 +36,8 @@ The most convenient way to use this option is to copy and paste parts from a III
 
 By selecting "Collection" as the type, you can import entire sets of manifests and collections from a IIIF collection. This is useful for downloading a subsection of manuscripts available from a large categorized source such as [IIIF Universe](https://github.com/ryanfb/iiif-universe) or various top-level collections hosted by institutional providers.
 
+_Warning_: Downloading an entire collection can take a significant amount of time, depending on the total number of canvases contained among all manifests in the collection. In addition, if the collection contains circular references, the importer can become stuck enumerating download tasks. Please use this feature with care and verify the input for size constraints.
+
 [[/images/import_collection_download.png]]
 
 You can also use the "From Paste" option to batch-download multiple hand-picked IIIF manifests at a time. Here is an example that you can enter in "JSON Data" to quickly import two manifests:
@@ -52,10 +54,6 @@ You can also use the "From Paste" option to batch-download multiple hand-picked 
 }
 ```
 [[/images/import_collection_manual.png]]
-
-_Warning_: Downloading an entire collection can take a substantial amount of time, depending on the total number of canvases contained among all manifests in the collection. In addition, if the collection contains circular references, the importer can become stuck enumerating download tasks. Please use this feature with care and verify the input for size constraints.
-
-
 
 # Status Panel
 
