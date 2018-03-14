@@ -5,7 +5,7 @@ IIIF Toolkit adds several new metadata elements to track IIIF-related informatio
 | Metadata Name | Option Slug | Description |
 | --- | --- | --- |
 | *Original @id* | ```iiifitems_collection_atid_element``` | If imported from an existing manifest, this holds the ID URI of the source. |
-| *IIIF Type* | ```iiifitems_collection_type_element``` | Can be one of the following: <ul><li>Default (currently same as Manifest)</li><li>Manifest (display as manifest, have Mirador viewer on its page)</li><li>Hidden (don't display as a manifest, no Mirador viewer on its page)</li></ul> |
+| *IIIF Type* | ```iiifitems_collection_type_element``` | Can be one of the following: <ul><li>Default (currently same as Manifest)</li><li>Manifest (display as manifest, have Mirador viewer on its page)</li><li>Collection (display as collection, have Mirador viewer with tree view on its page)</li><li>Hidden (don't display as a manifest, no Mirador viewer on its page)</li></ul> |
 | *JSON Data* | ```iiifitems_collection_json_element``` | If imported from an existing manifest, this holds the JSON that came from that manifest to serve as a foundation for regenerating a new manifest. |
 | *UUID* | ```iiifitems_collection_uuid_element``` | A UUID generated for the collection that identifies it within this installation and after exporting to another installation. |
 
