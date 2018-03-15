@@ -7,6 +7,12 @@ Configurations can be accessed via Plugins → IIIF Toolkit → Configure. In Om
     * ```{EXTENSION}```: The extension of the file, without the leading dot (e.g. ```jpg```)
 
     Note: If only content imported from existing manifests will be presented, this can be left blank.
+    
 * Mirador Path: The base path to the directory holding the main Mirador JS file and other supporting files. The default points to the plugin's own Mirador.
 * Mirador JS File: A path relative to the Mirador Path pointing to the main Mirador JS file. This is useful for embedding a custom Mirador build. The default points to the plugin's own Mirador JS file.
 * Mirador CSS File: A path relative to the Mirador Path pointing to the main Mirador CSS file. This is useful for theming the Mirador viewer. The default points to the plugin's own Mirador CSS file.
+* Show Mirador on IIIF Collections: Enable or disable the embedded Mirador viewer on collection-type Omeka collections.
+* Show Mirador on IIIF Manifests: Enable or disable the embedded Mirador viewer on manifest-type Omeka collections.
+* Show Mirador on items: Enable or disable the embedded Mirador viewer on Omeka items.
+* Show Mirador on files: Enable or disable the embedded Mirador viewer on Omeka files (admin-side view only).
+* Display public catalogue: Show or hide the "Browse Catalogue" link in the public navigation menu.
