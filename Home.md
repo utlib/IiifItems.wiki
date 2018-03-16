@@ -10,6 +10,7 @@ Welcome to the IIIF Toolkit Wiki!
 * [[IIIF Types ↔ Omeka Types]]
 * [[Mirador Viewer]]
 * [[Annotating]]
+* [[Building and Using IIIF Collections]]
 * [[Exhibits Builder Blocks]]
 * [[Simple Pages Shortcodes]]
 * [[Neatline Integration]]
