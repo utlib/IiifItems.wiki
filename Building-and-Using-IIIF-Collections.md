@@ -12,13 +12,13 @@ Collection-type collections created this way can have other Omeka collections ne
 
 Navigate the collection edit page, select "IIIF Collection Metadata" and change "Parent Collection". Then click "Save Changes".
 
-[[/images/collection_nest_existing.png]]
+[[/images/collections_nest_existing.png]]
 
 ### IIIF Collections or Manifests about to be imported
 
 On the import form, change "Parent" to the target collection-type collection to nest under, then proceed as usual.
 
-[[/images/collection_nest_import.png]]
+[[/images/collections_nest_import.png]]
 
 ### The Catalogue Tree
 
